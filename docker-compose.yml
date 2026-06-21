@@ -1,0 +1,4 @@
+# Arquivo inicial reservado para a orquestracao local do projeto.
+# Os servicos Docker serao adicionados nas proximas etapas das aulas.
+
+services: {}
